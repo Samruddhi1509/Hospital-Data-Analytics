@@ -15,11 +15,26 @@ Some key findings from the EDA include:
 - Cardiovascular issues are the most common Apache diagnosis.
 - The dataset primarily consists of Caucasian patients.
 
-## Machine Learning
-The project employs several machine learning techniques to predict outcomes and segment the patient population:
-1. **Regression:** Identifies that conditions such as leukemia, lymphoma, cirrhosis, and immunosuppression have positive impacts (increased likelihood) on mortality, while diabetes mellitus has a negative impact (decreased likelihood) with respect to death.
-2. **Classification:** Uses a Random Forest Classifier to predict hospital death.
-3. **Clustering:** K-Means clustering is utilized on age, diseases, and hospital death to divide ICU patients. Findings reveal that younger patients have a higher probability of survival and are less likely to develop severe complications (like diabetes, immunosuppression, or leukemia). However, older age groups show a smaller rate for specific diseases like AIDS, cirrhosis, and hepatic failure.
+## Technologies & Libraries Used
+- **Python** (core language)
+- **Pandas** & **NumPy** (data manipulation and numerical operations)
+- **Seaborn** & **Matplotlib** (data visualization)
+- **scikit-learn** (machine learning models and evaluation metrics)
+- **pydotplus** (decision tree visualization)
+
+## Machine Learning Models Evaluated
+The project employs and evaluates multiple machine learning algorithms for predictive and segmentation purposes:
+1. **Regression:** Logistic Regression is used to model binary outcomes, identifying that conditions like leukemia, lymphoma, cirrhosis, and immunosuppression positively impact mortality likelihood, while diabetes mellitus negatively impacts it.
+2. **Classification:** Various models were trained and compared, including:
+   - Random Forest Classifier (highlighted as a primary model)
+   - Decision Tree Classifier
+   - Gaussian Naive Bayes
+   - Multi-layer Perceptron (MLP) Classifier
+   - Bagging Classifier
+   - K-Nearest Neighbors (KNN) Classifier
+   - AdaBoost Classifier
+   - Support Vector Machine (SVC)
+3. **Clustering:** K-Means clustering segments ICU patients based on age, specific diseases, and hospital death. Findings show that younger patients have a higher probability of survival and a lower likelihood of developing severe complications (like diabetes or leukemia).
 
 ## Findings & Managerial Insights
 
